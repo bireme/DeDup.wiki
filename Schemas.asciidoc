@@ -48,14 +48,23 @@
  </config>
 
 **Explicação**
+
 pos
+
 name
+
 idxNGramField
+
 nGramField minScore="0.6"
+
 exactField requiredField
+
 match="MAX_SCORE"
+
 regExpField
+
 pattern
+
 groupNum
 
 **Arquivo pipe - POS**

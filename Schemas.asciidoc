@@ -50,25 +50,16 @@
 ** Explicação
 
 *** Arquivo pipe
+****pos0=Nome
+****pos1=ID
+****pos2=Título da Analítica
+****pos3=Título da Revista
+****pos4=Ano da Publicação
+****pos5=Volume
+****pos6=Número
+****pos7=Autores separados por //@//
+****pos8=página inicial
 
-pos0=Nome
-
-pos1=ID
-
-pos2=Título da Analítica
-
-pos3=Título da Revista
-
-pos4=Ano da Publicação
-
-pos5=Volume
-
-pos6=Número
-
-pos7=Autores separados por //@//
-
-pos8=página inicial
-
-**** Exemplo de arquivo Pipe
-LILACS_Sas|fiadmin-4|(en)Association of myelomeningocele and myelocystocele: case report|Arq. bras. neurocir|2014|33|4|Holanda, Maurus Marques de Almeida//@//Ferreira, Christian Diniz//@//Mota, Renan Cabral//@//Santos, Rayan Haquim Pinheiro|357
+*** Exemplo de arquivo Pipe
+****LILACS_Sas|fiadmin-4|(en)Association of myelomeningocele and myelocystocele: case report|Arq. bras. neurocir|2014|33|4|Holanda, Maurus Marques de Almeida//@//Ferreira, Christian Diniz//@//Mota, Renan Cabral//@//Santos, Rayan Haquim Pinheiro|357
 

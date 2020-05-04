@@ -49,7 +49,8 @@
 
 ** Explicação
 
-***Arquivo pipe
+Arquivo pipe
+
 pos0=Nome
 
 pos1=ID
@@ -68,6 +69,7 @@ pos7=Autores separados por //@//
 
 pos8=página inicial
 
-***Exemplo de arquivo Pipe
+Exemplo de arquivo Pipe
+
 LILACS_Sas|fiadmin-4|(en)Association of myelomeningocele and myelocystocele: case report|Arq. bras. neurocir|2014|33|4|Holanda, Maurus Marques de Almeida//@//Ferreira, Christian Diniz//@//Mota, Renan Cabral//@//Santos, Rayan Haquim Pinheiro|357
 

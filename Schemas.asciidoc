@@ -1,8 +1,7 @@
 # Fontes de Informação
 ## Referência Bibliográficos
 ### Artigo de Periódicos
-**Sas  - Três Campos**
-**configLILACS_Sas_Three.cfg**
+**Sas  - Três Campos** ==>> **configLILACS_Sas_Three.cfg**
 
  `<config>`
     `<score minValue="1.0" minFields="1"/>`
@@ -14,8 +13,7 @@
     `<exactField    pos="4" name="ano_publicacao" requiredField="titulo_revista"/>`
  `</config>`
 
-**Sas  - Cinco Campos**
-configLILACS_Sas_Five.cfg
+**Sas  - Cinco Campos** ==>> **configLILACS_Sas_Five.cfg**
 
  `<config>`
     `<score minValue="0.95" minFields="3"/>`
@@ -30,8 +28,7 @@ configLILACS_Sas_Five.cfg
  `</config>`
 
 
-**Sas  - Sete Campos**
-configLILACS_Sas_Seven.cfg
+**Sas  - Sete Campos** ==>> **configLILACS_Sas_Seven.cfg**
 
 ` <config>`
     `<score minValue="0.9" minFields="4"/>`
@@ -44,7 +41,6 @@ configLILACS_Sas_Seven.cfg
     `<exactField    pos="5" name="volume_fasciculo" requiredField="titulo_revista" match="MAX_SCORE"/>`
     `<exactField    pos="6" name="numero_fasciculo" requiredField="titulo_revista" match="MAX_SCORE"/>`
     `<nGramField    pos="7" name="autores" minScore="0.6"/>`
-    `<regExpField   pos="8" name="pagina_inicial" requiredField="titulo_revista" match="MAX_SCORE" patte`
-`rn="e?(\d+)" groupNum="1"/>`
+    `<regExpField   pos="8" name="pagina_inicial" requiredField="titulo_revista" match="MAX_SCORE" pattern="e?(\d+)" groupNum="1"/>`
  `</config>`
 

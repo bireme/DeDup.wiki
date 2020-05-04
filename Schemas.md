@@ -18,7 +18,7 @@ configLILACS_Sas_Three.cfg
 configLILACS_Sas_Five.cfg
 
  `<config>`
-    `<score minValue="0.95" minFields="3"/>`
+    `<score minValue="0.95" minFields="3"/>`/
     `<score minValue="0.8" minFields="4"/>`
     `<databaseField pos="0"/>`
     `<idField pos="1"/>`

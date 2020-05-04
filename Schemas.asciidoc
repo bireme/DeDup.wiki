@@ -1,6 +1,6 @@
 # Fontes de Informação
 
-## Referência Bibliográficos
+## Registros Bibliográficos
 
 ### Artigo de Periódicos
 
@@ -69,25 +69,29 @@ groupNum
 
 **Arquivo pipe - POS**
 
-pos0=Nome
+pos0=databaseField
 
-pos1=ID
+pos1=idField [2]
 
-pos2=Título da Analítica
+pos2=Título da Analítica [12, 13]
 
-pos3=Título da Revista
+pos3=Título da Revista [30]
 
-pos4=Ano da Publicação
+pos4=Ano da Publicação [65.4]
 
-pos5=Volume
+pos5=Volume [31]
 
-pos6=Número
+pos6=Número [32]
 
-pos7=Autores separados por //@//
+pos7=Autores [10,11] separados por //@//
 
-pos8=página inicial
+pos8=página inicial [14]
 
 **Exemplo de arquivo Pipe**
 
 LILACS_Sas|fiadmin-4|(en)Association of myelomeningocele and myelocystocele: case report|Arq. bras. neurocir|2014|33|4|Holanda, Maurus Marques de Almeida//@//Ferreira, Christian Diniz//@//Mota, Renan Cabral//@//Santos, Rayan Haquim Pinheiro|357
 
+Observações:
+1 - Se o Check leva em consideração o tamanho do Título da Analítica;
+2 - Como funciona quando somente parte do Título da Analítica e diferente (nome de medicamento, dividido em partes 1,2,3...) e são registros diferentes;
+3 - Incluir exemplos para facilitar o entendimento.

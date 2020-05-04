@@ -2,17 +2,17 @@
 ## Referência Bibliográficos
 ### Artigo de Periódicos
 **Sas  - Três Campos**
-configLILACS_Sas_Three.cfg
+**configLILACS_Sas_Three.cfg**
 
-` <config>
-    <score minValue="1.0" minFields="1"/>
-    <score minValue="0.8" minFields="2"/>
-    <databaseField pos="0"/>
-    <idField pos="1"/>
-    <idxNGramField pos="2" name="titulo_artigo"/>
-    <nGramField    pos="3" name="titulo_revista" minScore="0.6"/>
-    <exactField    pos="4" name="ano_publicacao" requiredField="titulo_revista"/>
- </config>`
+ `<config>`
+    `<score minValue="1.0" minFields="1"/>`
+    `<score minValue="0.8" minFields="2"/>`
+    `<databaseField pos="0"/>`
+    `<idField pos="1"/>`
+    `<idxNGramField pos="2" name="titulo_artigo"/>`
+    `<nGramField    pos="3" name="titulo_revista" minScore="0.6"/>`
+    `<exactField    pos="4" name="ano_publicacao" requiredField="titulo_revista"/>`
+ `</config>`
 
 **Sas  - Cinco Campos**
 configLILACS_Sas_Five.cfg
